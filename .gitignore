@@ -1,0 +1,20 @@
+# KiCad
+*.kicad_pcb-bak
+*.kicad_pro-bak
+*.kicad_sch-bak
+*.cache.lib
+__pycache__/
+
+# Fritzing
+*.fzz.bak
+.fritzing/
+
+# OS
+.DS_Store
+Thumbs.db
+*.tmp
+temp/
+
+# Logs
+*.log
+
