@@ -2,6 +2,10 @@
 
 [![Roomshall Guv'nor](branding/roomshall-logo.png)](https://github.com/tonybolanyo/roomshall-guvnor)
 
+[![Breadboard](https://img.shields.io/badge/Breadboard-🟡-yellow)](hardware/breadboard/)
+[![Simulation](https://img.shields.io/badge/Simulation-🟢-green)](hardware/simulation/)
+[![PCB](https://img.shields.io/badge/PCB-🔴-red)](hardware/kicad/)
+
 **Mini amplificador Marshall-style (2-3W room volume)** con preamp Guv'nor clon + LM386 + Direct Recording Out.
 
 ## Características

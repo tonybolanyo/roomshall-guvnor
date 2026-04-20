@@ -1,0 +1,13 @@
+name: Update Documentation
+on: [push]
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    - name: Generate BOM preview
+      run: echo "BOM actualizado" > bom/latest.csv
+    - name: Update status badges
+      run: |
+        echo "Breadboard: 🟡 $(date)" >> README.md
+
