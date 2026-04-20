@@ -1,6 +1,6 @@
 # Roomshall Guv'nor MkI
 
-[![Roomshall Guv'nor](branding/roomshall-logo.png)](https://github.com/tonybolanyo/roomshall-guvnor)
+[![Roomshall Guv'nor](branding/roomshall-logo.svg)](https://github.com/tonybolanyo/roomshall-guvnor)
 
 [![Breadboard](https://img.shields.io/badge/Breadboard-🟡-yellow)](hardware/breadboard/)
 [![Simulation](https://img.shields.io/badge/Simulation-🟢-green)](hardware/simulation/)
